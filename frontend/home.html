@@ -1,40 +1,122 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!--file main css -->
-    <link rel="stylesheet" href="/frontend/style/main.css">
-    <!-- rest page -->
-    <link rel="stylesheet" href="/frontend/style/normalize.css">
-<!-- font Awesome -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecommerce | Online</title>
+  <link rel="icon" href="/frontend/image/icon.png" />
 
-    <title>Ecommerce | online </title>
-    <link rel="icon" href="/frontend/image/icon.png">
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+  />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/frontend/style/main.css" />
 </head>
+
 <body>
-    <header>
-        <div class="container top-nav">
-            <a class="logo" href="#"><img src="/frontend/images/logo-black.png" alt="LogoBlack"></a>
-       <form action="" class="search">
-        <input type="search" placeholder="Search For Products...">
-        <button type="submit"> Search </button>
-       </form>
+  <header>
+    <div class="top_header">
+      <div class="container">
 
-     <div class="cart_header">
-        <div class="icon_cart">
-            <i class="fa-solid fa-bag-shopping"></i>
-            <span class="count_item">0</span>
-        </div>
-        <div class="total_price">
-            <p>My Cart:</p>
-            <p class="price_cart_head">$0</p>
+        <!-- Logo -->
+        <a href="#" class="logo">
+          <img src="/frontend/image/logo.png" alt="Logo" />
+        </a>
+
+        <!-- Search -->
+        <form class="search_box">
+          <div class="select_box">
+            <select id="category" name="category">
+              <option>All categories</option>
+              <option>Electronics</option>
+              <option>Fashion & Clothing</option>
+              <option>Television & Monitor</option>
+              <option>Jewelry & Watches</option>
+              <option>Washing Machines</option>
+              <option>Toys & Hobbies</option>
+              <option>Phones & Tablets</option>
+            </select>
+          </div>
+
+          <input
+            type="text"
+            name="search"
+            id="search"
+            placeholder="Search..."
+            required
+          />
+          <button type="submit">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </form>
+
+        <!-- Icons -->
+        <div class="header_icons">
+          <div class="icon">
+            <a href="#">
+              <i class="fa-regular fa-heart"></i>
+              <span class="count count_favourite">0</span>
+            </a>
+          </div>
+
+          <div class="icon">
+            <a href="#">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="count count_item_header">0</span>
+            </a>
+          </div>
         </div>
 
-     </div> 
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <div class="button_header">
+      <div class="container">
+        <nav class="nav">
+          <div class="category_nav">
+            <div  class="category_btn">
+
+              <i class="fa-solid fa-bars"></i>
+              <h2>Browse Category</h2>
+              <i class="fa-solid fa-angles-down"></i>
+            </div>
+         
+
+          <div  class="category_nav_list">
+               <a href="#">Top 10 Offers</a>
+               <a href="#">Electronics & Digita</a>
+               <a href="#">Phones & Tablet</a>
+               <a href="#">Fashion & Clothings</a>
+               <a href="#">Telivsion & Monitor</a>
+               <a href="#">Jewelry & Watches</a>
+               <a href="#">Toys & Hobbies</a>
+          </div>
+          </div>
+          <ul class="nav_links">
+            <li class="active"><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Accessories</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="login_signup btns">
+          <a class="btn" href="#">
+            Login <i class="fa-solid fa-users"></i>
+          </a>
+          <a class="btn" href="#">
+            Sign Up <i class="fa-solid fa-user-plus"></i>
+          </a>
         </div>
-    </header>
-    
+      </div>
+    </div>
+  </header>
+
+  <script src="/frontend/script/main.js"></script>
 </body>
 </html>
